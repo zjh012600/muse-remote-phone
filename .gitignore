@@ -1,0 +1,9 @@
+build/
+toolchain/
+*.apk
+*.idsig
+*.keystore
+__pycache__/
+phone_client.py
+mini_client.py
+helper.py
